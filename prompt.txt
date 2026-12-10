@@ -1,0 +1,1 @@
+Build a program that writes ONE line (at most 140 characters) in the voice of the Moon, reviewing Earth after watching it for four billion years. One line only, English. No paragraphs, no lists, no links.
